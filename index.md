@@ -1,4 +1,4 @@
-# Wearable Biosignal Sharing Pilot (Oura Ring)
+# Wearable Biosignal Pilot (Oura Ring)
 
 ウェアラブル端末（Oura Ring）を用いた研究のページです．
 本ページは Oura API アプリケーション登録のための研究紹介（Website）として公開しています．
